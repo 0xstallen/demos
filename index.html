@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demos de pagina | Mateus Stec</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    background: #0e1014; color: #e8ecf2; line-height: 1.6;
+    padding: 56px 20px;
+  }
+  .wrap { width: min(980px, 94vw); margin: 0 auto; }
+  h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); letter-spacing: -.02em; margin-bottom: 8px; }
+  p.sub { color: #8b95a5; margin-bottom: 40px; max-width: 56ch; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  a.cartao {
+    display: block; padding: 22px; border-radius: 12px;
+    background: #171a21; border: 1px solid #252a34;
+    color: inherit; text-decoration: none;
+    transition: border-color .18s ease, transform .18s ease;
+  }
+  a.cartao:hover { border-color: #3d76f5; transform: translateY(-2px); }
+  a.cartao strong { display: block; font-size: 1rem; margin-bottom: 4px; }
+  a.cartao span { font-size: .85rem; color: #8b95a5; }
+  footer { margin-top: 48px; font-size: .85rem; color: #6b7484; border-top: 1px solid #252a34; padding-top: 20px; }
+  footer a { color: #8b95a5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Demos de pagina</h1>
+  <p class="sub">Cada pagina foi montada para um comercio real, com nome, cor do ramo e botao de contato. Sao demonstracoes: os dados vem de fonte publica e a foto do cliente ainda nao entrou.</p>
+  <div class="grade">
+    <a class="cartao" href="angel-s-pharmacy/"><strong>Angel's Pharmacy | Orlando</strong><span>angel-s-pharmacy</span></a>
+    <a class="cartao" href="designs-by-carmen/"><strong>Designs By Carmen | Orlando</strong><span>designs-by-carmen</span></a>
+    <a class="cartao" href="jj-s-fusion-grille/"><strong>JJ's Fusion Grille | Orlando, FL</strong><span>jj-s-fusion-grille</span></a>
+    <a class="cartao" href="market-on-south/"><strong>Market On South | Orlando</strong><span>market-on-south</span></a>
+    <a class="cartao" href="metromeds-pharmacy/"><strong>MetroMeds Pharmacy | Orlando</strong><span>metromeds-pharmacy</span></a>
+    <a class="cartao" href="restaurante-boa-mesa/"><strong>Restaurante Boa Mesa | Curitiba, PR</strong><span>restaurante-boa-mesa</span></a>
+    <a class="cartao" href="y-nhu-bakery-cafe/"><strong>Y Nhu Bakery & Cafe | Orlando</strong><span>y-nhu-bakery-cafe</span></a>
+  </div>
+  <footer>
+    Feito por <a href="https://github.com/0xstallen">Mateus Stec</a>
+  </footer>
+</div>
+</body>
+</html>
