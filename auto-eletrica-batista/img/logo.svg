@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Auto Elétrica Batista">
+  <rect width="64" height="64" fill="#0a0c0f"/>
+  <rect x="1.5" y="1.5" width="61" height="61" fill="none" stroke="#ffc42e" stroke-width="2"/>
+  <path d="M37 7 L16 36 L29.5 36 L26 57 L47 27 L33.5 27 Z" fill="#ffc42e"/>
+</svg>
