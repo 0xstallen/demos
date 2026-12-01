@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Miss Pipoca Pet Shop">
+  <defs>
+    <clipPath id="anel">
+      <circle cx="64" cy="64" r="58"/>
+    </clipPath>
+  </defs>
+
+  <circle cx="64" cy="64" r="62" fill="#ffc61a"/>
+  <circle cx="64" cy="64" r="53" fill="#15110b"/>
+
+  <g clip-path="url(#anel)">
+    <!-- orelhas do cão -->
+    <ellipse cx="36" cy="57" rx="11" ry="17" fill="#8a5a2b" transform="rotate(-18 36 57)"/>
+    <ellipse cx="36" cy="57" rx="6.5" ry="11" fill="#c98a4b" transform="rotate(-18 36 57)"/>
+    <!-- orelhas do gato -->
+    <path d="M78 34 L88 22 L93 40 Z" fill="#ffc61a"/>
+    <path d="M101 40 L112 30 L112 52 Z" fill="#ffc61a"/>
+    <path d="M81 37 L87 29 L90 40 Z" fill="#f2765a"/>
+    <path d="M103 43 L109 36 L109 49 Z" fill="#f2765a"/>
+
+    <!-- cabeça do cão -->
+    <ellipse cx="50" cy="60" rx="24" ry="22" fill="#c98a4b"/>
+    <ellipse cx="50" cy="71" rx="15" ry="11" fill="#f3dcc0"/>
+    <ellipse cx="50" cy="64" rx="5.4" ry="4.2" fill="#20180f"/>
+    <path d="M50 68 v6" stroke="#20180f" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M50 74 q-5 5 -9 1" stroke="#20180f" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <path d="M50 74 q5 5 9 1" stroke="#20180f" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <circle cx="41" cy="55" r="3.4" fill="#20180f"/>
+    <circle cx="59" cy="55" r="3.4" fill="#20180f"/>
+    <circle cx="42.2" cy="53.8" r="1.2" fill="#ffffff"/>
+    <circle cx="60.2" cy="53.8" r="1.2" fill="#ffffff"/>
+    <path d="M50 79 q-6 7 0 9 q6 -2 0 -9" fill="#f2765a"/>
+
+    <!-- cabeça do gato -->
+    <ellipse cx="96" cy="64" rx="20" ry="18" fill="#ffc61a"/>
+    <ellipse cx="96" cy="71" rx="11" ry="8" fill="#ffe9a8"/>
+    <path d="M96 70 l-3.4 -3 h6.8 z" fill="#20180f"/>
+    <path d="M96 72 v4" stroke="#20180f" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M96 76 q-4 4 -7 0" stroke="#20180f" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    <path d="M96 76 q4 4 7 0" stroke="#20180f" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    <circle cx="89" cy="61" r="3" fill="#20180f"/>
+    <circle cx="103" cy="61" r="3" fill="#20180f"/>
+    <circle cx="90" cy="60" r="1.05" fill="#ffffff"/>
+    <circle cx="104" cy="60" r="1.05" fill="#ffffff"/>
+    <path d="M80 68 h-7" stroke="#20180f" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M80 73 h-8" stroke="#20180f" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M112 68 h7" stroke="#20180f" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M112 73 h8" stroke="#20180f" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- bandanas -->
+    <path d="M31 82 q19 12 38 0 l-4 12 q-15 9 -30 0 z" fill="#ffc61a"/>
+    <path d="M77 86 q11 8 22 0 l-3 10 q-8 6 -16 0 z" fill="#ffc61a"/>
+    <circle cx="47" cy="89" r="1.7" fill="#15110b"/>
+    <circle cx="56" cy="89" r="1.7" fill="#15110b"/>
+    <circle cx="39" cy="89" r="1.7" fill="#15110b"/>
+    <circle cx="84" cy="91" r="1.5" fill="#15110b"/>
+    <circle cx="92" cy="91" r="1.5" fill="#15110b"/>
+  </g>
+
+  <!-- patinhas -->
+  <g fill="#ffc61a">
+    <circle cx="22" cy="105" r="4.2"/>
+    <circle cx="16.5" cy="98" r="2.4"/>
+    <circle cx="23" cy="95.5" r="2.4"/>
+    <circle cx="29.5" cy="98" r="2.4"/>
+  </g>
+  <g fill="#ffc61a">
+    <circle cx="106" cy="105" r="4.2"/>
+    <circle cx="100.5" cy="98" r="2.4"/>
+    <circle cx="107" cy="95.5" r="2.4"/>
+    <circle cx="113.5" cy="98" r="2.4"/>
+  </g>
+</svg>
