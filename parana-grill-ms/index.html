@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark light">
+<title>Paraná Grill | Restaurante desde 1980 em Chapadão do Sul, MS</title>
+<meta name="description" content="Carnes na chapa, massas e risotos no centro de Chapadão do Sul. Almoço e jantar de segunda a sábado, com delivery. Cardápio com preços e pedidos pelo WhatsApp.">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="canonical" href="https://0xstallen.github.io/demos/parana-grill-ms/">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Paraná Grill | Desde 1980 em Chapadão do Sul">
+<meta property="og:description" content="Carne na chapa, massa fresca e a mesma mesa desde 1980. Almoço e jantar de segunda a sábado, com delivery.">
+<meta property="og:image" content="img/picanha-chapa.jpg">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preload" as="image" href="img/picanha-chapa.jpg" fetchpriority="high">
+<link rel="stylesheet" href="estilo.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<div class="faixa" aria-label="Informações rápidas">
+  <div class="wrap faixa-linha">
+    <span class="mono">Paraná Grill · desde 1980</span>
+    <span class="mono faixa-meio">Chapadão do Sul · MS</span>
+    <span class="mono">Pedidos: (67) 99948-4328</span>
+  </div>
+</div>
+
+<header class="topo" id="topo">
+  <div class="wrap topo-linha">
+    <a class="marca" href="#topo" aria-label="Paraná Grill, início">
+      <img class="logo" src="img/logo.png" alt="Paraná Grill" width="900" height="639">
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Seções">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#casa">A casa</a>
+      <a href="#delivery">Delivery</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="topo-acoes">
+      <button class="botao-tema" id="botao-tema" type="button" aria-pressed="false" aria-label="Alternar tema claro e escuro">
+        <span class="tema-icone" aria-hidden="true">◐</span>
+      </button>
+      <a class="btn btn-brasa" href="#delivery">Pedir agora</a>
+      <button class="botao-menu" id="botao-menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="heroi" aria-labelledby="titulo-principal">
+    <div class="wrap heroi-grade">
+      <div class="heroi-texto revelar">
+        <p class="olho">Restaurante · Chapadão do Sul</p>
+        <h1 id="titulo-principal">Carne na chapa, massa fresca e a mesma mesa desde 1980.</h1>
+        <p class="linha-fina">
+          No centro de Chapadão do Sul, o Paraná Grill serve almoço e jantar de segunda a sábado.
+          Filé à cubana, picanha na chapa, risotos e massas feitas na hora. Salão para receber
+          e delivery para quem prefere a mesa de casa.
+        </p>
+        <div class="heroi-acoes">
+          <a class="btn btn-brasa" href="https://api.whatsapp.com/send?phone=5567999484328&amp;text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer">Pedir no WhatsApp</a>
+          <a class="btn btn-linha" href="#cardapio">Ver o cardápio</a>
+        </div>
+        <ul class="selos">
+          <li class="mono">Almoço e jantar</li>
+          <li class="mono">Delivery</li>
+          <li class="mono">Desde 1980</li>
+        </ul>
+      </div>
+
+      <figure class="heroi-foto revelar">
+        <img src="img/picanha-chapa.jpg" alt="Picanha fatiada na chapa com queijo derretido" width="620" height="360" fetchpriority="high">
+        <figcaption class="mono">Picanha à moda Paraná Grill · R$ 129</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="tira" aria-hidden="true">
+    <div class="tira-conteudo mono">
+      <span>Chapa quente</span><span>·</span><span>Massa fresca</span><span>·</span>
+      <span>Delivery no centro</span><span>·</span><span>Almoço e jantar</span><span>·</span>
+      <span>Desde 1980</span><span>·</span><span>Chapa quente</span><span>·</span>
+      <span>Massa fresca</span><span>·</span><span>Delivery no centro</span><span>·</span>
+      <span>Almoço e jantar</span><span>·</span><span>Desde 1980</span><span>·</span>
+    </div>
+  </div>
+
+  <section class="secao" id="cardapio" aria-labelledby="titulo-cardapio">
+    <div class="wrap">
+      <div class="cabeca revelar">
+        <p class="olho">Cardápio</p>
+        <h2 id="titulo-cardapio">O que sai da nossa cozinha</h2>
+        <p class="linha-fina">
+          Preços do cardápio de 2026. Porções para dividir, pratos individuais e as carnes
+          que a casa serve desde a primeira década.
+        </p>
+      </div>
+
+      <div class="abas revelar" role="tablist" aria-label="Seções do cardápio">
+        <button class="aba" type="button" role="tab" data-alvo="todas" aria-selected="true">Tudo</button>
+        <button class="aba" type="button" role="tab" data-alvo="carnes" aria-selected="false">Carnes</button>
+        <button class="aba" type="button" role="tab" data-alvo="massas" aria-selected="false">Massas e risotos</button>
+        <button class="aba" type="button" role="tab" data-alvo="entradas" aria-selected="false">Entradas</button>
+        <button class="aba" type="button" role="tab" data-alvo="peixes" aria-selected="false">Peixes e saladas</button>
+        <button class="aba" type="button" role="tab" data-alvo="bebidas" aria-selected="false">Bebidas</button>
+      </div>
+
+      <div class="menu-grade" id="menu-grade">
+
+        <div class="menu-bloco revelar" data-secao="carnes">
+          <h3 class="menu-titulo">Carnes</h3>
+          <p class="menu-sub mono">Nossos tradicionais carros-chefe, do chef há mais de 20 anos</p>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Filé à cubana</span></div>
+            <p class="item-desc">Filé mignon à milanesa com ragu de ervilha, presunto e azeitona na manteiga, batata frita, banana e queijo empanado.</p>
+            <p class="item-preco mono">Individual R$ 119 · serve 3 R$ 235 · serve 5 R$ 295</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Picanha à moda Paraná Grill</span></div>
+            <p class="item-desc">Picanha grelhada com queijo e banana, arroz branco, fritas e salada. Servida na chapa.</p>
+            <p class="item-preco mono">1 pessoa R$ 129 · 2 pessoas R$ 239</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Filé mignon à moda Paraná Grill</span></div>
+            <p class="item-desc">Filé mignon grelhado e acebolado com queijo, arroz, fritas e salada. Servido na chapa.</p>
+            <p class="item-preco mono">1 pessoa R$ 129 · 2 pessoas R$ 229</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Filé à parmegiana</span></div>
+            <p class="item-desc">Filé mignon à milanesa com molho de tomate, ervilha e mussarela, arroz branco, salada e fritas.</p>
+            <p class="item-preco mono">Individual R$ 69 · serve 2 R$ 198 · serve 3 R$ 235</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Contra filé à moda Paraná Grill</span></div>
+            <p class="item-desc">Contra filé grelhado com queijo, arroz, fritas e salada. Servido na chapa.</p>
+            <p class="item-preco mono">1 pessoa R$ 95 · 2 pessoas R$ 189</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Bife ancho</span></div>
+            <p class="item-desc">Entrecôte ou filé de costela com arroz, batata frita, farofa e molho chimichurri.</p>
+            <p class="item-preco mono">R$ 75</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Filé de frango</span></div>
+            <p class="item-desc">Filé de frango na chapa com queijo e banana, arroz branco, fritas e salada.</p>
+            <p class="item-preco mono">1 pessoa R$ 79 · 2 pessoas R$ 139</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Prato executivo</span></div>
+            <p class="item-desc">Salada, arroz, feijão, ovo, bife e batata frita. O almoço do dia a dia.</p>
+            <p class="item-preco mono">R$ 69</p>
+          </div>
+        </div>
+
+        <div class="menu-bloco revelar" data-secao="massas">
+          <h3 class="menu-titulo">Massas e risotos</h3>
+          <p class="menu-sub mono">Prato individual</p>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Risoto quatro queijos</span></div>
+            <p class="item-desc">Quatro queijos e ervas, escoltado por mignon grelhado.</p>
+            <p class="item-preco mono">R$ 69</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Risoto cremoso de camarão</span></div>
+            <p class="item-desc">Camarão salteado com caldo de peixe e ervas, finalizado com parmesão.</p>
+            <p class="item-preco mono">R$ 75</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Spaghetti à bolonhesa</span></div>
+            <p class="item-desc">Spaghetti ao sugo com cubos de filé mignon.</p>
+            <p class="item-preco mono">R$ 55</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Spaghetti 4 queijos</span></div>
+            <p class="item-desc">Molho branco com bacon e medalhão de mignon.</p>
+            <p class="item-preco mono">R$ 59</p>
+          </div>
+        </div>
+
+        <div class="menu-bloco revelar" data-secao="entradas">
+          <h3 class="menu-titulo">Entradas e petiscos</h3>
+          <p class="menu-sub mono">Para começar e para dividir na mesa</p>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Picanha à moda do chef</span></div>
+            <p class="item-desc">Isca de picanha acebolada, pão artesanal, fritas, tomate cereja e molho da casa.</p>
+            <p class="item-preco mono">R$ 149</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Isca de mignon ao gorgonzola</span></div>
+            <p class="item-desc">Cubos de filé mignon com fatias de pão italiano e molho gorgonzola.</p>
+            <p class="item-preco mono">R$ 98</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Isca de tilápia</span></div>
+            <p class="item-desc">Tilápia em iscas, crocante por fora e macia por dentro.</p>
+            <p class="item-preco mono">R$ 79</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Frango à passarinho</span></div>
+            <p class="item-desc">O clássico da mesa de entrada, com alho e cheiro-verde.</p>
+            <p class="item-preco mono">R$ 65</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Frango oriental</span></div>
+            <p class="item-desc">Cubos de frango à milanesa com molho agridoce picante.</p>
+            <p class="item-preco mono">R$ 69</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Pastelzinho de carne seca</span></div>
+            <p class="item-desc">Carne seca com requeijão, oito unidades.</p>
+            <p class="item-preco mono">R$ 45</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Fritas crocante</span></div>
+            <p class="item-desc">Batata frita coberta com bacon e mussarela.</p>
+            <p class="item-preco mono">R$ 49</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Batata frita</span></div>
+            <p class="item-desc">Porção da casa.</p>
+            <p class="item-preco mono">R$ 42</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Polenta frita</span></div>
+            <p class="item-desc">Crocante fora, cremosa dentro.</p>
+            <p class="item-preco mono">R$ 49</p>
+          </div>
+        </div>
+
+        <div class="menu-bloco revelar" data-secao="peixes">
+          <h3 class="menu-titulo">Peixes e saladas</h3>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Tilápia à Bella Meuniere</span></div>
+            <p class="item-desc">Filés de tilápia grelhados com molho de camarão, alcaparra e champignon, arroz, salada e batata cozida na manteiga.</p>
+            <p class="item-preco mono">R$ 89</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Ceviche de tilápia</span></div>
+            <p class="item-desc">Tilápia fresca com cebola roxa, pimentão, leite de coco, limão e salsinha.</p>
+            <p class="item-preco mono">R$ 49</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Salada à moda do chef</span></div>
+            <p class="item-desc">Alface roxa e americana, rúcula, tomate cereja, cebola roxa, cenoura, lascas de mussarela, croutons e molho agridoce. Com filé de peixe ou frango.</p>
+            <p class="item-preco mono">R$ 69</p>
+          </div>
+        </div>
+
+        <div class="menu-bloco revelar" data-secao="bebidas">
+          <h3 class="menu-titulo">Bebidas</h3>
+          <p class="menu-sub mono">Gelada, na medida</p>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Long neck Heineken</span></div>
+            <p class="item-preco mono">R$ 12,90</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Long neck Stella Artois</span></div>
+            <p class="item-preco mono">R$ 12,90</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Água mineral</span></div>
+            <p class="item-desc">Com ou sem gás.</p>
+            <p class="item-preco mono">R$ 6,50</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Sucos de fruta</span></div>
+            <p class="item-desc">Laranja, limão, morango, abacaxi com hortelã, acerola e maracujá.</p>
+          </div>
+          <div class="item">
+            <div class="item-linha"><span class="item-nome">Refrigerantes, suco de uva integral e H2O</span></div>
+            <p class="item-desc">Lata, 600 ml e 2 litros.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="menu-nota mono">
+        Valores sujeitos a alteração sem aviso prévio. Bebidas e sobremesas do dia direto no salão.
+      </p>
+      <div class="menu-rodape revelar">
+        <a class="btn btn-linha" href="https://drive.google.com/file/d/14wDt33rTbHdUOYoS8wkZgtTSW1fTOliO/view" target="_blank" rel="noopener noreferrer">Cardápio completo em PDF</a>
+        <a class="btn btn-brasa" href="https://api.whatsapp.com/send?phone=5567999484328&amp;text=Ol%C3%A1%21%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer">Fazer pedido</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao-galeria" id="galeria" aria-labelledby="titulo-galeria">
+    <div class="wrap">
+      <div class="cabeca revelar">
+        <p class="olho">Da cozinha</p>
+        <h2 id="titulo-galeria">O que chega na mesa</h2>
+      </div>
+
+      <div class="grade-fotos">
+        <figure class="foto revelar">
+          <img src="img/file-cubana.jpg" alt="Filé à cubana com batata palha, banana e ovo" width="1200" height="1696" loading="lazy">
+          <figcaption class="mono">Filé à cubana</figcaption>
+        </figure>
+        <figure class="foto revelar">
+          <img src="img/risoto-camarao.jpg" alt="Risoto cremoso com camarões salteados" width="618" height="360" loading="lazy">
+          <figcaption class="mono">Risoto de camarão</figcaption>
+        </figure>
+        <figure class="foto revelar">
+          <img src="img/risoto-mignon.jpg" alt="Risoto quatro queijos com medalhões de mignon" width="620" height="361" loading="lazy">
+          <figcaption class="mono">Risoto quatro queijos</figcaption>
+        </figure>
+        <figure class="foto revelar">
+          <img src="img/massas.jpg" alt="Massa com molho e batata frita servida na mesa" width="618" height="360" loading="lazy">
+          <figcaption class="mono">Massas da casa</figcaption>
+        </figure>
+        <figure class="foto revelar">
+          <img src="img/espaguete.jpg" alt="Espaguete à bolonhesa com cubos de filé" width="313" height="367" loading="lazy">
+          <figcaption class="mono">Spaghetti à bolonhesa</figcaption>
+        </figure>
+        <figure class="foto revelar">
+          <img src="img/bife-ancho.jpg" alt="Bife ancho com arroz, farofa e batata" width="304" height="176" loading="lazy">
+          <figcaption class="mono">Bife ancho</figcaption>
+        </figure>
+        <figure class="foto revelar">
+          <img src="img/tilapia.jpg" alt="Filé de tilápia grelhado com legumes" width="356" height="208" loading="lazy">
+          <figcaption class="mono">Tilápia grelhada</figcaption>
+        </figure>
+        <figure class="foto revelar">
+          <img src="img/parmegiana.jpg" alt="Filé à parmegiana com arroz branco e fritas" width="415" height="240" loading="lazy">
+          <figcaption class="mono">Filé à parmegiana</figcaption>
+        </figure>
+        <figure class="foto revelar">
+          <img src="img/frango-passarinho.jpg" alt="Frango à passarinho dourado em travessa" width="1242" height="361" loading="lazy">
+          <figcaption class="mono">Frango à passarinho</figcaption>
+        </figure>
+        <figure class="foto revelar">
+          <img src="img/suco-laranja.jpg" alt="Suco de laranja natural com laranjas ao lado" width="463" height="339" loading="lazy">
+          <figcaption class="mono">Suco de laranja</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao-casa" id="casa" aria-labelledby="titulo-casa">
+    <div class="wrap casa-grade">
+      <div class="casa-texto revelar">
+        <p class="olho">A casa</p>
+        <h2 id="titulo-casa">Quem valoriza tradição sabe exatamente onde está</h2>
+        <p>
+          O Paraná Grill abriu as portas em 1980 e nunca saiu do mesmo lugar: a chapa quente,
+          o cheiro de manteiga na batata e a mesa comprida onde a família se senta.
+        </p>
+        <p>
+          Quatro décadas depois, a cozinha segue o mesmo caminho. Massa feita na hora, carne
+          no ponto, molho que leva o tempo que precisa levar. Nada aqui nasceu para foto.
+          Nasceu para ser comido no salão, com conversa em volta.
+        </p>
+        <p>
+          O almoço atende quem trabalha no centro. O jantar recebe quem tem tempo de sentar.
+          E o delivery leva a mesma comida para casa, no mesmo padrão.
+        </p>
+        <ul class="lista-check">
+          <li>Chapa e grelhados feitos na hora do pedido</li>
+          <li>Massas e risotos preparados na casa</li>
+          <li>Atendimento de segunda a sábado, almoço e jantar</li>
+        </ul>
+      </div>
+
+      <aside class="casa-cartao revelar" aria-label="Resumo da casa">
+        <p class="mono cartao-rotulo">Ficha da casa</p>
+        <dl class="ficha">
+          <div><dt class="mono">Casa</dt><dd>Paraná Grill</dd></div>
+          <div><dt class="mono">Desde</dt><dd>1980</dd></div>
+          <div><dt class="mono">Endereço</dt><dd>Av. Oito, 1056, Centro, Chapadão do Sul, MS</dd></div>
+          <div><dt class="mono">Funciona</dt><dd>Segunda a sábado, almoço e jantar</dd></div>
+          <div><dt class="mono">Pedidos</dt><dd>(67) 99948-4328</dd></div>
+        </dl>
+        <a class="btn btn-brasa btn-largo" href="tel:+5567999484328">Ligar para a casa</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="secao secao-delivery" id="delivery" aria-labelledby="titulo-delivery">
+    <div class="wrap">
+      <div class="cabeca revelar">
+        <p class="olho">Delivery</p>
+        <h2 id="titulo-delivery">Três passos e a comida sai</h2>
+      </div>
+
+      <ol class="passos">
+        <li class="passo revelar">
+          <span class="passo-num mono">01</span>
+          <h3>Escolha no cardápio</h3>
+          <p>Veja os pratos e os preços aqui mesmo. Se preferir, abra o cardápio completo em PDF.</p>
+        </li>
+        <li class="passo revelar">
+          <span class="passo-num mono">02</span>
+          <h3>Mande no WhatsApp</h3>
+          <p>Um pedido por mensagem, com o endereço e o ponto da carne. A casa confirma o tempo.</p>
+        </li>
+        <li class="passo revelar">
+          <span class="passo-num mono">03</span>
+          <h3>Receba ou retire</h3>
+          <p>Entrega na região central de Chapadão do Sul. Retirada no balcão também vale.</p>
+        </li>
+      </ol>
+
+      <div class="delivery-acoes revelar">
+        <a class="btn btn-brasa" href="https://api.whatsapp.com/send?phone=5567999484328&amp;text=Ol%C3%A1%21%20Quero%20pedir%20pelo%20delivery." target="_blank" rel="noopener noreferrer">Pedir no WhatsApp</a>
+        <a class="btn btn-linha" href="tel:+5567999484328">Ligar e pedir</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao-contato" id="contato" aria-labelledby="titulo-contato">
+    <div class="wrap contato-grade">
+      <div class="revelar">
+        <p class="olho">Contato</p>
+        <h2 id="titulo-contato">Onde a gente fica</h2>
+        <address class="endereco">
+          <span class="mono">Endereço</span>
+          Av. Oito, 1056, Centro<br>
+          Chapadão do Sul, MS, 79560-000
+        </address>
+        <div class="contato-linhas">
+          <a class="contato-linha" href="tel:+5567999484328">
+            <span class="mono">Telefone e WhatsApp</span>
+            <strong>(67) 99948-4328</strong>
+          </a>
+          <a class="contato-linha" href="https://www.instagram.com/parana.grill/" target="_blank" rel="noopener noreferrer">
+            <span class="mono">Instagram</span>
+            <strong>@parana.grill</strong>
+          </a>
+          <a class="contato-linha" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+Paran%C3%A1+Grill+Chapad%C3%A3o+do+Sul+MS" target="_blank" rel="noopener noreferrer">
+            <span class="mono">Como chegar</span>
+            <strong>Abrir no Google Maps</strong>
+          </a>
+        </div>
+      </div>
+
+      <div class="horarios revelar">
+        <p class="mono cartao-rotulo">Horários</p>
+        <dl class="ficha">
+          <div><dt class="mono">Segunda a sábado</dt><dd>Almoço e jantar</dd></div>
+          <div><dt class="mono">Domingo</dt><dd>Fechado</dd></div>
+          <div><dt class="mono">Delivery</dt><dd>No horário de funcionamento</dd></div>
+        </dl>
+        <p class="aviso mono">Horário pode mudar em feriado. Confirme pelo WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape-grade">
+      <div class="rodape-marca">
+        <img class="logo logo-pequeno" src="img/logo.png" alt="Paraná Grill" width="900" height="639">
+        <p class="mono">Chapadão do Sul · MS · desde 1980</p>
+      </div>
+      <nav class="rodape-nav" aria-label="Rodapé">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#casa">A casa</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#contato">Contato</a>
+        <a href="tel:+5567999484328">(67) 99948-4328</a>
+      </nav>
+    </div>
+
+    <ul class="seguranca" aria-label="Segurança e privacidade">
+      <li class="mono">Site estático</li>
+      <li class="mono">Sem cookies</li>
+      <li class="mono">Sem rastreadores</li>
+      <li class="mono">Sem biblioteca de terceiro</li>
+      <li class="mono">Links externos com noopener</li>
+    </ul>
+
+    <div class="rodape-base">
+      <p class="mono">Nenhum dado de visitante é coletado neste site.</p>
+      <p class="mono">by mateus stec</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
